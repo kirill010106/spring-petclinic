@@ -41,7 +41,7 @@ public class BaseEntity implements Serializable {
 	}
 
 	public void setId(Integer id) {
-		this.id = i
+		this.id =
 	}
 
 	public boolean isNew() {
